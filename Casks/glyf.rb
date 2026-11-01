@@ -2,8 +2,7 @@ cask "glyf" do
   version "0.3.1"
   sha256 "ab920e2d954dd05cfb089007839e738279a62127a2a3271b99f036d92d3b3e92"
 
-  url "https://github.com/molovo/glyf-releases/releases/download/v#{version}/Glyf.dmg",
-      verified: "github.com/molovo/glyf-releases/"
+  url "https://github.com/molovo/glyf-releases/releases/download/v#{version}/Glyf.dmg"
   name "Glyf"
   desc "Menu bar character picker for Unicode, emoji and Nerd Font icons"
   homepage "https://glyf.molovo.co/"

@@ -3,8 +3,11 @@
 Homebrew casks for apps by [molovo](https://molovo.co).
 
 ```sh
+brew trust molovo/tap
 brew install --cask molovo/tap/glyf
 ```
+
+Homebrew asks you to trust a tap before it loads casks from outside Homebrew's own repositories.
 
 | Cask | App |
 | --- | --- |
