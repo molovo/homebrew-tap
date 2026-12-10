@@ -1,6 +1,6 @@
 cask "glyf" do
-  version "0.3.1"
-  sha256 "ab920e2d954dd05cfb089007839e738279a62127a2a3271b99f036d92d3b3e92"
+  version "0.4.1"
+  sha256 "3fa6e5a4986dd89ebdfd54e5975cf138104feb0ca8d3e7577411ebfd84dfce33"
 
   url "https://github.com/molovo/glyf-releases/releases/download/v#{version}/Glyf.dmg"
   name "Glyf"
